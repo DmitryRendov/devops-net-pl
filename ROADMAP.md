@@ -9,13 +9,13 @@
 - [x] Define time budget & success metrics
 - [x] Document answers in `docs/product/`
 
-## Phase 2 — Strategy 🟡 (current)
-- [ ] Positioning options
+## Phase 2 — Strategy ✅
+- [x] Positioning options
 - [x] Tech stack decision (ADR)
-- [ ] Monetization roadmap
-- [ ] Content pillars + 10-topic backlog
+- [x] Monetization roadmap
+- [x] Content pillars + 10-topic backlog
 
-## Phase 3 — MVP Scope ⚪
+## Phase 3 — MVP Scope 🟡 (current)
 - [ ] MVP feature list
 - [ ] v1.0 / v2.0 outline
 - [ ] Risks & dependencies
