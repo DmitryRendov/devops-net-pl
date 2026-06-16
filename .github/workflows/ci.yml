@@ -1,0 +1,13 @@
+# Placeholder — will be filled in Phase 4 once stack is decided.
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "CI placeholder. Configure in Phase 4."
