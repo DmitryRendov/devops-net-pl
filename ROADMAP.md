@@ -2,16 +2,16 @@
 
 > Living document. Updated at each phase transition.
 
-## Phase 1 — Discovery 🟡 (current)
-- [ ] Define target audience & language strategy
-- [ ] Define content niche & differentiation
-- [ ] Define monetization preferences
-- [ ] Define time budget & success metrics
-- [ ] Document answers in `docs/product/`
+## Phase 1 — Discovery ✅
+- [x] Define target audience & language strategy
+- [x] Define content niche & differentiation
+- [x] Define monetization preferences
+- [x] Define time budget & success metrics
+- [x] Document answers in `docs/product/`
 
-## Phase 2 — Strategy ⚪
+## Phase 2 — Strategy 🟡 (current)
 - [ ] Positioning options
-- [ ] Tech stack decision (ADR)
+- [x] Tech stack decision (ADR)
 - [ ] Monetization roadmap
 - [ ] Content pillars + 10-topic backlog
 

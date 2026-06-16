@@ -1,15 +1,19 @@
 # Target Audience
 
-> To be filled during Phase 1 Discovery.
+
+Discovery snapshot: 2026-06-16
 
 ## Primary
-- TBD
+- Middle/Senior DevOps engineers
 
 ## Secondary
-- TBD
+- Junior-to-Middle engineers transitioning into Cloud/DevOps
+- Engineering managers and tech leads evaluating platform decisions
 
 ## Language strategy
-- TBD (RU / BE / EN mix)
+- Russian + English in separate sections
 
 ## Where they hang out
-- TBD
+- LinkedIn (professional updates and article distribution)
+- Telegram technical communities (RU-speaking segment)
+- GitHub/technical communities via practical references

@@ -13,4 +13,11 @@ A senior Cloud/DevOps engineer (15+ yrs) wants to:
 - Build a SaaS
 
 ## Success looks like
-TBD in Phase 1 (3 / 6 / 12-month metrics).
+- Weekly time budget: 4 hours/week
+- 3 months: 6 published posts, 200 visits
+- 6 months: 12 published posts, 1,000 visits
+- 12 months: 24 published posts, first paid offer
+
+## Positioning direction (Discovery)
+- Career + architecture bridge: practical content from the perspective of a
+	delivery manager with solution architecture depth

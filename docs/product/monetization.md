@@ -6,6 +6,9 @@
 - No monetization pressure
 - Build email list / followers
 
+Discovery preference:
+- Primary first monetization path after traction: consulting leads from content
+
 ## Year 2 — Soft monetization
 - Affiliate links?
 - Paid newsletter?
