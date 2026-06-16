@@ -12,6 +12,7 @@ Phase 2: Strategy. Discovery-driven approach with low-pressure monetization.
 **Goal:** Test low-effort monetization without adding operational stress.
 - Primary: optional consulting discovery calls, capped to a small monthly limit.
 - Secondary: affiliate links only in genuinely relevant posts.
+- Supporter option: early access to selected articles (for example 3-7 days before public release) for donation-platform subscribers on Boosty, Patreon, or Ko-fi.
 - Optional: one small paid artifact (template/checklist) if there is clear demand.
 - Outcome target: learn what works with minimal pressure; keep content quality and consistency first.
 
