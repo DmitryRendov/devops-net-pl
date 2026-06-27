@@ -5,7 +5,7 @@
 **Decider:** @drendov
 
 ## Goal
-Launch a production-ready bilingual blog on Django + Wagtail that supports publishing and discoverability while minimizing feature scope to hit 6-month metrics (12 posts, 1k visits).
+Launch a production-ready bilingual blog on Django + Wagtail that supports publishing and discoverability while minimizing feature scope to hit 6-month metrics (12 posts, 1k visits). English is the default language; Russian is a secondary localized section.
 
 ## v1.0 Feature List (MVP)
 
@@ -17,18 +17,18 @@ Launch a production-ready bilingual blog on Django + Wagtail that supports publi
 - [ ] Draft/Published state management
 
 ### Content Organization
-- [ ] Two top-level sections: `/ru/` and `/en/` (language prefixes)
-- [ ] Three content pillars as taxonomies: Delivery, Architecture, Career
-- [ ] Post listing page for each language + each pillar
-- [ ] Breadcrumb navigation (Home > Language > Pillar > Post)
+- English is the default language served at the site root (`/`); Russian is served under the `/ru/` prefix
+- Content pillars as taxonomies for v1.0: Architecture, Architect-Manager, Automation, Career
+- Post listing page per language and per pillar
+- Breadcrumb navigation (Home > Pillar > Post; Russian pages prefixed with `/ru/`)
 
 ### SEO & Discovery
-- [ ] Meta title, meta description, og:image on every post
-- [ ] Sitemap.xml generation (both languages)
-- [ ] robots.txt with allow crawl rules
-- [ ] Structured data (JSON-LD) for BlogPosting schema
-- [ ] Canonical URLs (prevent duplicate indexing across lang versions)
-- [ ] Mobile-responsive design (mobile-first CSS)
+- Meta title, meta description, og:image on every post
+- Sitemap.xml generation (both languages)
+- robots.txt with allow crawl rules
+- Structured data (JSON-LD) for BlogPosting schema
+- Canonical URLs and `hreflang` tags linking each post to its other-language equivalent
+- Mobile-responsive design (mobile-first CSS)
 
 ### Email & Engagement
 - [ ] Email signup form (footer + sidebar)
@@ -39,9 +39,16 @@ Launch a production-ready bilingual blog on Django + Wagtail that supports publi
 ### Operations
 - [ ] Docker Compose setup (web + postgres + caddy)
 - [ ] Daily automated PostgreSQL backup (local volume + retention)
-- [ ] Health check endpoint (`GET /health`)
+- [ ] Health check endpoint (`GET /health`) designed to double as the container liveness probe (checks app + DB connectivity, returns 200/503)
 - [ ] Basic structured logging (Django logging to stdout, picked up by container)
 - [ ] Environment config via .env (DB, email API key, Cloudflare settings)
+- [ ] Local development guide for running and debugging the stack (see `docs/runbooks/local-dev.md`)
+
+### Design & Frontend
+- [ ] Tailwind CSS as the MVP styling framework, using only the minimal utility classes needed
+- [ ] Light theme only — no dark theme, no gradients
+- [ ] Custom, neutral styling that avoids generic AI-generated template aesthetics (no purple/violet accents, no glassmorphism, no oversized hero gradients)
+- [ ] Readable typography and content-first layout optimized for long-form articles
 
 ### Performance & Security
 - [ ] HTTPS enforced (TLS via Cloudflare + Caddy origin cert)
@@ -53,6 +60,7 @@ Launch a production-ready bilingual blog on Django + Wagtail that supports publi
 
 ## v2.0 Features (Post-MVP)
 
+- [ ] Add two optional pillars to taxonomy: AI-Native and Minecraft Lab
 - [ ] Social comments (Disqus or native Wagtail comments)
 - [ ] "Recommended reading" sidebar (related posts by pillar)
 - [ ] Advanced search (full-text across both languages)
@@ -77,7 +85,7 @@ Launch a production-ready bilingual blog on Django + Wagtail that supports publi
 ## Definition of Done (v1.0)
 
 - [ ] All MVP features implemented and tested in staging
-- [ ] First 3 blog posts written and published (one per pillar)
+- [ ] First 3 blog posts written and published (across at least 3 pillars, English-first)
 - [ ] Database backup + restore drill passed
 - [ ] DNS and TLS verified working
 - [ ] Google Search Console claim + sitemap submission

@@ -3,4 +3,4 @@
 Operational procedures — deployment, incident response, backups, etc.
 
 ## Index
-- _none yet_
+- [Local Development](local-dev.md) — run and debug the stack locally

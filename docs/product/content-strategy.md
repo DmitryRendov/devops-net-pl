@@ -47,11 +47,12 @@ Phase 2: Strategy.
 2. The Architect-Manager Hybrid — I'm a Delivery Manager who reads PRs. Here's why
 3. Automation & Pragmatic DevOps — The Ansible/Terraform/TeamCity tactical pillar
 4. Career, Mentorship & The Long Game — Staying technical at 45: what I do, what I dropped
-5. Bonus Pillar: The Minecraft Lab — 10+ years Minecraft setup in production
+5. Breaking In When AI Raised the Bar — Helping AI-native entrants close the experience & hands-on gap
+6. Bonus Pillar: The Minecraft Lab — 10+ years Minecraft setup in production
 
 ## Cadence
 - Target: 2 posts/month (aligned to 4h/week budget)
-- Mix: 60% architecture/delivery, 30% career, 10% minecraft lab
+- Mix: 50% architecture/delivery, 25% career, 15% AI-native juniors, 10% minecraft lab
 
 ## Starter Backlog (10 Topics)
 
@@ -69,6 +70,7 @@ Phase 2: Strategy.
 | 8 | "Multi-cloud: strategy or résumé-driven development?" | Architecture | Controversial, drives engagement |
 | 9 | "Saying no to the customer's tech choice" | Hybrid | Manager wisdom, highly relatable |
 | 10 | "Staying technical at 45" | Career | Closes the loop on personal brand |
+| 11 | "AI writes the code. Who debugs it? Why juniors still need to go deep." | AI-Native | Timely, high-SEO, opens the new pillar + learning-product funnel |
 
 ### Pillar 1: 🏛 Architecture in Practice
 
@@ -129,8 +131,28 @@ The "45 years old, 15+ years in IT" perspective.
 - LinkedIn vs. blog: why I post here, not there (great opening post!)
 - The "Delivery Manager" title: glamorous title, what it actually means
 
+### Pillar 5: 🤖 Breaking In When AI Raised the Bar
+Addresses the **AI-native entrants** segment (see audience.md). Helps new engineers close the *experience & hands-on* gap that AI cannot fill — turning AI-accelerated learning into demonstrable, operated systems. High empathy, high SEO, and a natural funnel into future learning products.
+
+**Core thesis:** AI gives everyone the *answer*; it doesn't give you *judgment*. The new moat for juniors is provable hands-on experience, debugging instinct, and production sense.
+
+Topics:
+- "AI writes the code. Who debugs it? Why juniors still need to go deep."
+- "From AI-generated to AI-operated: ship one small system you actually run"
+- "The junior's portfolio in 2026: real running systems, not tutorial clones"
+- "How to tell when your AI assistant is confidently wrong (infra edition)"
+- "Build production sense without a production job: a hands-on lab path"
+- "What employers really mean by 'senior expectations from juniors'"
+- "The 5 fundamentals AI lets you skip — and why that ends your career" (networking, IAM, state, failure modes, cost)
+- "Interviewing as a junior in an AI-native world: how to prove judgment"
+- "Use AI to learn 10x faster — then prove you didn't cheat yourself"
+- "A starter homelab/cloud lab that teaches what bootcamps skip"
+- "Reading an AI-generated Terraform plan: a junior's survival guide"
+
+> Funnel note: this pillar is the most direct bridge to future courses/learning products. Keep posts actionable (labs, checklists, portfolio prompts) so they double as lead magnets.
+
 ### Bonus Pillar: 🎮 The Minecraft Lab
-Optional 5th pillar — your secret weapon for SEO + warmth.
+Optional 6th pillar — your secret weapon for SEO + warmth.
 
 - It's a real production system (uptime, users, costs, incidents)
 - It's a small enough scope to fully explain
