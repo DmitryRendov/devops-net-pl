@@ -1,0 +1,46 @@
+name: Claude PR Review
+
+on:
+  pull_request:
+    types: [opened, synchronize, ready_for_review, reopened]
+  issue_comment:
+    types: [created]
+
+jobs:
+  review:
+    # Run on PR events, or when someone comments "@claude" on a PR
+    if: |
+      github.event_name == 'pull_request' ||
+      (github.event_name == 'issue_comment' &&
+       github.event.issue.pull_request != null &&
+       contains(github.event.comment.body, '@claude'))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          # On PR open/update: automated review with Django/Wagtail context
+          # On "@claude <question>": interactive — Claude responds to the comment
+          prompt: |
+            Review this pull request for the devops.net.pl Django/Wagtail blog.
+
+            Focus on:
+            - Correctness bugs and logic errors
+            - Security issues (Django security best practices, XSS, CSRF, SQL injection)
+            - Django/Wagtail conventions (model design, migrations, view patterns)
+            - Breaking changes to the content model or i18n setup (en + ru)
+            - Missing or incorrect database migrations
+            - Static files / Whitenoise configuration issues
+            - Docker/Compose or Caddy config problems
+
+            Keep feedback concise. Skip style nits unless they indicate a real risk.
+            Post findings as inline PR comments on the relevant lines.
